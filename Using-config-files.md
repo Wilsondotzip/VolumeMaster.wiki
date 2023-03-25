@@ -1,4 +1,3 @@
-## Using config files
 Configuration files are mainly used to bind applications to potentiometers and define the COM port your HAM is connected to. A config file is needed in order to run the HAM software, so make sure your config.yaml file is in the same directory. Config files are written using YAML, here's an example config file.
 ```YAML
 comport: COM4
