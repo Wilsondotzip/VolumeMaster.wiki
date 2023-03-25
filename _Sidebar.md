@@ -1,0 +1,1 @@
+[FAQ](https://github.com/Wilsondotzip/HardwareApplicationMixer/wiki/FAQ)
