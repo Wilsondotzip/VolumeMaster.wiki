@@ -1,5 +1,3 @@
-
-## How to build your own
 ### Before building
 1. First make sure you have everything from the [BOM](#bom)
 2. If you want to use the designed case you will need a 3D printer. Otherwise you're free to make your own out of whatever  material you like! You can get the 3D print  files on [Printables](https://www.printables.com/model/342910-ham-low-profile-front-controls-case) or download them straight from the repo [here](https://github.com/Wilsondotzip/HardwareApplicationMixer/tree/main/Models) 
