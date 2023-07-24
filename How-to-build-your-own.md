@@ -1,6 +1,7 @@
 ### Before building
 1. First make sure you have everything from the [BOM](#bom)
-2. If you want to use the designed case you will need a 3D printer. Otherwise you're free to make your own out of whatever  material you like! You can get the 3D print  files on [Printables](https://www.printables.com/model/342910-ham-low-profile-front-controls-case) or download them straight from the repo [here](https://github.com/Wilsondotzip/HardwareApplicationMixer/tree/main/Models) 
+2. If you want to use the designed case you will need a 3D printer. Otherwise you're free to make your own out of whatever  material you like! You can get the 3D print  files on [Printables](https://www![HAM-Controller-Breakdown](https://user-images.githubusercontent.com/58171274/214249625-39367b9b-4ed1-4e00-ba27-8ec25c6b40d4.png)
+.printables.com/model/342910-ham-low-profile-front-controls-case) or download them straight from the repo [here](https://github.com/Wilsondotzip/HardwareApplicationMixer/tree/main/Models) 
 3. You will need to have a working version of the [Arduino IDE](https://www.arduino.cc/en/software) this is required to flash the firmware. 
 ### Step 1: 3D Printing
 Slice and print the 3D case files. You will need one of each file however you do not need to print case.stl that is not made for 3D printing. The recommended  print settings are as follows:
@@ -42,9 +43,9 @@ An example of a possible serial monitor output:
 Before leaving the Arduino IDE take note of what COM port your device is using. This will be used when setting up the config file.
 
 ### Step 6: Running the software
-The hard part is done! HAM offers two software varients, a headless and a GUI version both for Windows. Download the package you want from the releases page or the repo's software folder. Before using the headless version please read [Using Config Files](#using-config-files). Make sure the config file, icon and HAM-Headless.exe are in the same folder then open `HAM-WindowsGUI.exe`. Thanks to our new QOL update you can check the connection status by looking at the tray icon's colour. Green is good, red is bad! 
+The hard part is done! HAM offers two software varients, a headless and a GUI version both for Windows. Download the package you want from the releases page or the repo's software folder. Before using the headless version please read [Using Config Files](#using-config-files). Make sure the config file, icon and HAM-Headless.exe are in the same folder then open `HAM-WindowsGUI.exe`.
 Here's a quick rundown on how to use the software.
+![image](https://github.com/Wilsondotzip/HAMixer/assets/58171274/c517356d-0aa8-4e8e-8a3f-c0c8be0a9296)
 
-![WindowsGUI](https://github.com/Wilsondotzip/HardwareApplicationMixer/blob/experimental/Images/HAM-Controller-BreakdownNewGUI.png)
 
 To verify it is indeed working go to `Settings > System > Sound > Volume mixer` and watch the application volumes change as you turn the knobs provided you have setup your config file.
