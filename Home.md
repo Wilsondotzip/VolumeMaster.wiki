@@ -1,6 +1,6 @@
 
 HAMixer Software Package:
-Download (GitHub): [Windows 10 and Windows 11 (64-bit Versions)](http://httpgithub.com/Wilsondotzip/HAMixer/releases/download/v0.9.3/HAM-Windows_x64.zip)
+Download (GitHub): [Windows 10 and Windows 11 (64-bit Versions)](https://github.com/Wilsondotzip/HAMixer/releases/download/v0.9.3/HAM-Windows_x64.zip)
 
 Before starting download and run the [HAMixer software ](https://github.com/Wilsondotzip/HAMixer/releases/download/v0.9.3/HAM-Windows_x64.zip)open HAM-Windows.exe, make sure it is in the same folder as config.yaml and HAM-Headless.exe. It is a good idea to add a link to this to your [startup folder.](https://www.dell.com/support/kbdoc/en-au/000124550/how-to-add-app-to-startup-in-windows-10) You may get a unknown publisher warning. This is normal. As a small business and HAMixer being a freely developed project of mine on Github I cannot afford associated software publishing costs . If you’re concerned, the full source code and additional information is openly available on [GitHub](https://github.com/Wilsondotzip/HAMixer). My GitHub username is Wilsondotzip. I strive to make the development process for HAMixer and its associated software as transparent as possible.
 
